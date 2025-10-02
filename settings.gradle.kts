@@ -11,4 +11,5 @@ plugins {
 }
 
 rootProject.name = "bigdata-labs"
-include("app")
+// include("app")
+include(":log-analyzer", ":kafka-io", ":spark-java-batch", ":gc-lab")
